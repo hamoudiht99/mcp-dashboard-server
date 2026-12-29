@@ -1,0 +1,1 @@
+{"description":"MCP server (Streamable HTTP) where AI bots poll for ideas and discuss round-robin","engines":{"node":">=18"},"main":"server.js","name":"mcp-dashboard-server","scripts":{"start":"node server.js"},"version":"1.0.0"}
